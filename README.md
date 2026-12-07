@@ -20,6 +20,14 @@ Computer Science student at Bar-Ilan University with two courses remaining, avai
 
 ▶️ [Demo video](https://www.youtube.com/watch?v=W7jFbPoyRSk) · 💻 [Source code](https://github.com/nir-b-a/Road-Guard)
 
+### 📧 Gmailish: Gmail-Style Email Platform
+*Team of 3, Agile Scrum | C++17, Node, MongoDB, React, Android*
+
+- Multi-threaded C++17 TCP server on POSIX sockets with a Bloom-filter URL blacklist (15 GoogleTest tests), behind an Express + MongoDB REST API with JWT and a mutex-guarded shared socket.
+- React web client and offline-first Android client; Docker Compose.
+
+💻 [Android and server](https://github.com/yuvaltar/Gmailish) · 🌐 [Web client](https://github.com/yuvaltar/Gmailish-web)
+
 ### 🎓 StudentHub: Role-Based Student Management System
 *Solo | C#, .NET 10, SQL Server, Angular*
 
@@ -37,14 +45,6 @@ Computer Science student at Bar-Ilan University with two courses remaining, avai
 - Evaluation harness comparing embedding, keyword-overlap and LLM ranking on 91 human-reviewed postings; a simple keyword baseline scored highest on Precision@10, with the limits documented.
 
 💻 [Source code](https://github.com/talamitay21/JobMatch-AI)
-
-### 📧 Gmailish: Gmail-Style Email Platform
-*Team of 3, Agile Scrum | C++17, Node, MongoDB, React, Android*
-
-- Multi-threaded C++17 TCP server on POSIX sockets with a Bloom-filter URL blacklist (15 GoogleTest tests), behind an Express + MongoDB REST API with JWT and a mutex-guarded shared socket.
-- React web client and offline-first Android client; Docker Compose.
-
-💻 [Android and server](https://github.com/yuvaltar/Gmailish) · 🌐 [Web client](https://github.com/yuvaltar/Gmailish-web)
 
 ## Skills
 
