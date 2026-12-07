@@ -2,36 +2,63 @@
   <img src="banner.svg" alt="Tal Amitay – Computer Science, Full-Stack, Computer Vision" width="100%">
 </p>
 
-# Hi, I'm Tal Amitay 👋
+# Tal Amitay
 
-Computer Science student at Bar-Ilan University (graduating April 2027) and Full-Stack developer.
-I enjoy building end-to-end systems, from mobile apps to cloud backends to computer-vision models.
+**Junior Software Engineer | Backend, Systems and ML / Computer Vision | C++, Python, Java**
 
-## 🚗 Featured project: RoadGuard – AI Traffic Violation Detection
+Computer Science student at Bar-Ilan University with two courses remaining, available full-time immediately. Builds complete, tested systems end to end: a multi-threaded C++ TCP server, REST backends in Node, ASP.NET Core and FastAPI, React, Angular and Android clients, a RAG pipeline with its own evaluation harness, and an ML/CV pipeline that won an Outstanding Project award.
 
-🏆 **Award-winning project: selected as an "Outstanding Project".**
+## Projects
 
-RoadGuard turns everyday Android phones into dashcams and automatically detects traffic violations
-(solid-line crossing, speeding, yellow-line driving). Every detection goes to a human reviewer
-before any action is taken.
+### 🚗 RoadGuard: Dashcam Traffic-Violation Detection
+*Final project, team of 3, 🏆 Outstanding Project award | Python, PyTorch, YOLO, OpenCV, Kotlin, Node, MongoDB, React*
 
-- **Computer vision:** YOLOv8 detection, BoT-SORT tracking, GPS/IMU speed estimation, licence-plate recognition
-- **Model training:** three custom models, for lane markings, licence plates and tires
-- **Backend and cloud:** Node.js/Express, MongoDB, Cloudflare R2 presigned uploads
-- **Clients:** Android app (Java) and a React authority dashboard
+- Turns an uncalibrated phone camera into a dashcam that flags solid/yellow-line crossings, right-shoulder driving and speeding, tuned for recall with a human reviewer making the final call.
+- YOLO11x tracking with BoT-SORT plus fine-tuned YOLOv8-seg lane and YOLO11n tire models; ghost-mask lane memory, a tire cascade and K-of-M temporal gating (~80% of violations detected; highway false positives cut from 6.7 to 0.9 per minute with no recall loss).
+- Speed estimation from pinhole geometry and a constant-acceleration Kalman filter with RTS smoother, fused with GPS/gyro (~97% accuracy).
+- Kotlin/CameraX app uploads to Cloudflare R2 via presigned URLs; Node/Express + MongoDB job queue with atomic claiming and a stale-job watchdog; Docker Compose CPU/GPU profiles; React review dashboard; 55 Jest tests and 16 pytest modules.
 
-▶️ [Watch the demo](https://www.youtube.com/watch?v=W7jFbPoyRSk) · 💻 [Source code](https://github.com/nir-b-a/Road-Guard)
+▶️ [Demo video](https://www.youtube.com/watch?v=W7jFbPoyRSk) · 💻 [Source code](https://github.com/nir-b-a/Road-Guard)
 
-## 📧 Gmailish
+### 🎓 StudentHub: Role-Based Student Management System
+*Solo | C#, .NET 10, SQL Server, Angular*
 
-A full-stack Gmail-style email platform (Android, React, Node.js, C++).
+- Admin/Teacher/Student system on ASP.NET Core Minimal APIs with CQRS/MediatR, EF Core migrations, T-SQL stored procedures, JWT auth with PBKDF2 password hashing, and an Angular 21 client.
+- Cut user-search time about 53% (28.25 ms to 13.40 ms median) on 100k users by adding targeted indexes, with a scripted, reproducible benchmark.
+- 117 passing tests (80 xUnit, 32 Playwright E2E, 5 Angular) run in GitHub Actions CI against a SQL Server container; CD then publishes the API and web Docker images to GHCR.
+
+💻 [Source code](https://github.com/talamitay21/StudentHub)
+
+### 🤖 JobMatch-AI: Resume-to-Job RAG Pipeline
+*Solo | Python, FastAPI, PostgreSQL + pgvector, LangGraph, Ollama*
+
+- Matches a resume against a job-application ledger using pgvector HNSW retrieval with filters and citations; a LangGraph workflow routes questions to matching, document Q&A, read-only SQL stats or report export; local LLM via Ollama; Streamlit UI.
+- Prompt-injection guardrail on all job text, checked on a 37-case synthetic suite (in-sample); 72 passing tests run in GitHub Actions CI (ruff lint + pytest against a pgvector container); CD then publishes a Docker image to GHCR.
+- Evaluation harness comparing embedding, keyword-overlap and LLM ranking on 91 human-reviewed postings; a simple keyword baseline scored highest on Precision@10, with the limits documented.
+
+💻 [Source code](https://github.com/talamitay21/JobMatch-AI)
+
+### 📧 Gmailish: Gmail-Style Email Platform
+*Team of 3, Agile Scrum | C++17, Node, MongoDB, React, Android*
+
+- Multi-threaded C++17 TCP server on POSIX sockets with a Bloom-filter URL blacklist (15 GoogleTest tests), behind an Express + MongoDB REST API with JWT and a mutex-guarded shared socket.
+- React web client and offline-first Android client; Docker Compose.
 
 💻 [Android and server](https://github.com/yuvaltar/Gmailish) · 🌐 [Web client](https://github.com/yuvaltar/Gmailish-web)
 
-## 🛠 Skills
+## Skills
 
-Python · Java · JavaScript · C/C++ · Node.js · React · MongoDB · SQL · PyTorch · OpenCV · Docker · Git
+- **Languages:** C++ (multi-threading), C, Python, Java, Kotlin, JavaScript, TypeScript, C#, SQL (T-SQL), Bash
+- **Backend and Web:** Node, Express, ASP.NET Core, EF Core, MediatR/CQRS, FastAPI, REST, JWT, React, Angular, Android
+- **Systems:** Linux, POSIX threads and sockets
+- **ML / CV / AI:** PyTorch, CUDA, YOLO, OpenCV, BoT-SORT, Kalman filtering, NumPy, SciPy, RAG, LangGraph, pgvector, Ollama
+- **Data and DevOps:** PostgreSQL, SQL Server, MongoDB, MySQL, SQLite, Docker, CI/CD with GitHub Actions, Cloudflare R2, Git
+- **Testing:** Jest, pytest, GoogleTest, xUnit, Playwright
 
-## 📫 Contact
+## Education
 
-[LinkedIn](https://www.linkedin.com/in/tal-amitay21/)
+**B.Sc. Computer Science, Bar-Ilan University** | Expected Jan 2027 | Outstanding Project award (final project)
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/tal-amitay21/) · [GitHub](https://github.com/talamitay21)
