@@ -13,5 +13,5 @@
     <text x="600" y="200">git commit -m "ship it"</text>
   </g>
   <text x="450" y="105" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="700" fill="#e6edf3">Tal Amitay</text>
-  <text x="450" y="145" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="20" fill="#58a6ff">&lt;Software Engineer /&gt; Systems · AI · Security</text>
+  <text x="450" y="145" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="20" fill="#58a6ff">Backend · Full-Stack · AI/ML · Systems · DevOps · QA</text>
 </svg>

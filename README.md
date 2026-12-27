@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="banner.svg" alt="Tal Amitay – Software, Systems, AI, Security" width="100%">
+  <img src="banner.svg" alt="Tal Amitay – Backend, Full-Stack, AI/ML, Systems, DevOps, QA" width="100%">
 </p>
 
 # Tal Amitay
 
-**Junior Software Engineer | Full-Stack, Systems, AI and Security | C++, Python, Java**
+**Junior Software Engineer | Backend, Full-Stack, AI/ML, Systems, DevOps and QA | C++, Python, Java**
 
 Computer Science graduate of Bar-Ilan University (December 2026), available full-time immediately. Builds complete, tested systems end to end: a multi-threaded C++ TCP server, REST backends in Node, ASP.NET Core and FastAPI, React, Angular and Android clients, a RAG pipeline with its own evaluation harness, a security-layered AI agent, and an ML/CV pipeline that won an Outstanding Project award.
 
