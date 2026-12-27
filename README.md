@@ -4,9 +4,9 @@
 
 # Tal Amitay
 
-**Junior Software Engineer | Software, Systems, AI and Security | C++, Python, Java**
+**Junior Software Engineer | Full-Stack, Systems, AI and Security | C++, Python, Java**
 
-Computer Science student at Bar-Ilan University with two courses remaining, available full-time immediately. Builds complete, tested systems end to end: a multi-threaded C++ TCP server, REST backends in Node, ASP.NET Core and FastAPI, React, Angular and Android clients, a RAG pipeline with its own evaluation harness, a security-layered AI agent, and an ML/CV pipeline that won an Outstanding Project award.
+Computer Science graduate of Bar-Ilan University (December 2026), available full-time immediately. Builds complete, tested systems end to end: a multi-threaded C++ TCP server, REST backends in Node, ASP.NET Core and FastAPI, React, Angular and Android clients, a RAG pipeline with its own evaluation harness, a security-layered AI agent, and an ML/CV pipeline that won an Outstanding Project award.
 
 ## Projects
 
@@ -15,17 +15,18 @@ Computer Science student at Bar-Ilan University with two courses remaining, avai
 
 - Turns an uncalibrated phone camera into a dashcam that flags solid/yellow-line crossings, right-shoulder driving and speeding, tuned for recall with a human reviewer making the final call.
 - YOLO11x tracking with BoT-SORT plus fine-tuned YOLOv8-seg lane and YOLO11n tire models; ghost-mask lane memory, a tire cascade and K-of-M temporal gating (~80% of violations detected; highway false positives cut from 6.7 to 0.9 per minute with no recall loss).
-- Speed estimation from pinhole geometry and a constant-acceleration Kalman filter with RTS smoother, fused with GPS/gyro (~97% accuracy).
+- Led the speed estimation, developed with a teammate: pinhole geometry and a constant-acceleration Kalman filter with RTS smoother, fused with GPS/gyro. In our tests against GPS in the filmed car, it was about 97% accurate.
 - Kotlin/CameraX app uploads to Cloudflare R2 via presigned URLs; Node/Express + MongoDB job queue with atomic claiming and a stale-job watchdog; Docker Compose CPU/GPU profiles; React review dashboard; 55 Jest tests and 16 pytest modules.
 
 ▶️ [Demo video](https://www.youtube.com/watch?v=W7jFbPoyRSk) · 💻 [Source code](https://github.com/nir-b-a/Road-Guard)
 
 ### 🛡️ Watchtower: Security-Layered AI Agent for Incident Triage
-*Agentic AI security hackathon with Red Hat and Nebius, team of 6, December 2026 | Python, Docker*
+*Agentic AI security hackathon with Red Hat and Nebius, December 2026 | Python, Docker*
 
-- An AI agent that reads alerts and logs can be hijacked by instructions planted inside them. Watchtower investigates simulated service incidents and reports to the on-call engineer, behind six independent security layers, so a fooled model still cannot act outside its permissions.
-- Largest contributor (88 of 132 commits). Led the identity, tool-permission and secret-redaction layers: every caller is authenticated, any tool call not explicitly allowed is refused, and known secret formats are removed from the output.
+- An AI agent that reads alerts and logs can be hijacked by instructions planted inside them. Watchtower investigates simulated service incidents and reports to the on-call engineer, behind six independent security layers, so fooling the model is not enough to act outside its permissions.
+- Largest contributor (88 of the team's 132 commits). Led the identity, tool-permission and secret-redaction layers: every caller is authenticated, any tool call not explicitly allowed is refused, and known secret formats are removed from the output.
 - Built the incident simulation, the monitoring rules and a standalone approval service where a person approves or rejects an action.
+- In tests with the layers off, all 10 planted secrets leaked and all 7 out-of-scope tool calls were approved. With them on, none were, and valid calls still worked.
 - 782 passing tests, including probes that switch layers off and check that another one still blocks.
 
 💻 [Source code](https://github.com/agentic-ai-security-biu-2026/ch5-dor-amit)
@@ -33,6 +34,7 @@ Computer Science student at Bar-Ilan University with two courses remaining, avai
 ### 📧 Gmailish: Gmail-Style Email Platform
 *Team of 3, Agile Scrum | C++17, Node, MongoDB, React, Android*
 
+- Led the development of the platform: web client, Android app, REST API and C++ server.
 - Multi-threaded C++17 TCP server on POSIX sockets with a Bloom-filter URL blacklist (15 GoogleTest tests), behind an Express + MongoDB REST API with JWT and a mutex-guarded shared socket.
 - React web client and offline-first Android client; Docker Compose.
 
@@ -67,7 +69,7 @@ Computer Science student at Bar-Ilan University with two courses remaining, avai
 
 ## Education
 
-**B.Sc. Computer Science, Bar-Ilan University** | Expected Jan 2027 | Outstanding Project award (final project)
+**B.Sc. Computer Science, Bar-Ilan University** | Graduated December 2026 | Outstanding Project award (final project)
 
 ## Contact
 
